@@ -12,15 +12,15 @@ o cabo de rede.
 prejudicar sua audição.
 
 - Evitar comer muito próximo do teclado para evitar acumulo de resido e 
-danificar o teclado.
+danificar o teclado. <br>
 
 **USO DO COMPUTADOR**
 
 A W&S Tecnologia não ensina conceitos básicos de informática por exemplo: como se usa o Excel, como se usa o Sistema.
 Porém preparamos uma trilha de conhecimento, com vídeos do Youtube, que pode ajudar o cliente a usar o melhor do 
-seu computador.
+seu computador. <br>
 
-CLIQUE AQUI PARA ACESSAR A LISTA DE CURSOS
+[CLIQUE AQUI PARA ACESSAR A LISTA DE CURSOS](https://github.com/Wanderson304/WeS-Tecnologia-Suporte-a-Clientes-/wiki/Cursos-%E2%80%90-trilha-de-conhecimento) <br>
 
 **SOBRE A GARANTIA DO COMPUTADOR** <BR>
 
@@ -30,7 +30,7 @@ O computador tem a garantia de 90 dias, das peças.
 
 - O baixo valor do produto não é devido a qualidade ruim, mas
 faz parte de um projeto chamado "DEIXA EU CRESCER" pois entendemos
-que na atualidade, ter acesso a um computador, facilita no desenvolvimento profissional.
+que na atualidade, ter acesso a um computador, facilita no desenvolvimento profissional. <br>
 
 **SUPORTE AO CLIENTE** <BR>
 
@@ -40,3 +40,9 @@ E-mail: suporte@westecnologia.com <br>
 WhatsApp: 11 99297-2541 <br>
 
 Para este produto o suporte funciona de 18:00 pm ás 19:00 PM
+
+Att,
+
+W&S Tecnologia <br>
+Maua-SP <br>
+
