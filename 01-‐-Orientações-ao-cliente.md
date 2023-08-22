@@ -7,6 +7,7 @@ Use o sistema para desligar.
 
 [CLIQUE AQUI PARA VER DICAS SOBRE COMO DESLIGAR O COMPUTADOR](https://www.youtube.com/watch?v=3waftXXfRII) 
 
+- Não desliga seu computador quando ele estiver reiniciando ou atualizando 
 - O Computador tem placa de Wi-fi, mas para uma melhor experiência recomendamos usa 
 o cabo de rede.
 
