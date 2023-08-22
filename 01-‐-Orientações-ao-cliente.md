@@ -23,7 +23,7 @@ A W&S Tecnologia não ensina conceitos básicos de informática por exemplo: com
 Porém preparamos uma trilha de conhecimento, com vídeos do Youtube, que pode ajudar o cliente a usar o melhor do 
 seu computador. <br>
 
-[CLIQUE AQUI PARA ACESSAR A LISTA DE CURSOS](https://github.com/Wanderson304/WeS-Tecnologia-Suporte-a-Clientes-/wiki/Cursos-%E2%80%90-trilha-de-conhecimento) <br>
+[CLIQUE AQUI PARA ACESSAR A LISTA DE CURSOS](https://github.com/Wanderson304/WeS-Tecnologia-Suporte-a-Clientes-/wiki/02-%E2%80%90-Cursos-%E2%80%90-trilha-de-conhecimento) <br>
 
 **SOBRE A GARANTIA DO COMPUTADOR** <BR>
 
