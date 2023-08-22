@@ -3,7 +3,9 @@ Abaixo segue as orientações sobre computadores comprados na W&S Tecnologia
 **ORIENTAÇÕES DE USO DE COMPUTADORES**
 
 - Nunca desligar o computador no botão ou na tomada.
-Use o sistema para desligar.
+Use o sistema para desligar. 
+
+[CLIQUE AQUI PARA VER DICAS SOBRE COMO DESLIGAR O COMPUTADOR](https://www.youtube.com/watch?v=3waftXXfRII) 
 
 - O Computador tem placa de Wi-fi, mas para uma melhor experiência recomendamos usa 
 o cabo de rede.
