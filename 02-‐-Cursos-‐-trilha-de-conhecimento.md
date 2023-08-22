@@ -1,5 +1,7 @@
 **CURSOS BÁSICO DE INFORMATICA**
 
+[CLIQUE AQUI PARA VOLTA PARA TELA INICIAL](https://github.com/Wanderson304/WeS-Tecnologia-Suporte-a-Clientes-/wiki/01-%E2%80%90-Orienta%C3%A7%C3%B5es-ao-cliente)
+
 _O conteúdo abaixo foi organizado para que você possa ter o conhecimento básico sobe uso do pacote Office 365 e o Windows 10_
 
 **Curso Windows 10**
