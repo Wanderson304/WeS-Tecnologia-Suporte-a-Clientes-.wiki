@@ -4,7 +4,7 @@ _O conteúdo abaixo foi organizado para que você possa ter o conhecimento bási
 
 **Curso Windows 10**
 
-[Curso Windows 10 Básico](ttps://www.youtube.com/watch?v=IldPMbfLb1E&list=PLygT8WLZkp1Rqq2x1tAz0G-lcfo7k8csm) <br>
+[Curso Windows 10 Básico](https://www.youtube.com/watch?v=IldPMbfLb1E&list=PLygT8WLZkp1Rqq2x1tAz0G-lcfo7k8csm) <br>
 [Curso Windows 10 Intermediário](https://www.youtube.com/watch?v=X_MiTe5kVhc&list=PL_k3SS5rTw2XS9SGPjeglk5_qdkiGMgeD) <br>
 
 **Curso de Office 2016**
