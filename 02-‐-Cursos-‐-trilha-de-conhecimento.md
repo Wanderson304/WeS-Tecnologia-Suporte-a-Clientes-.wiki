@@ -28,5 +28,7 @@ _O conteúdo abaixo foi organizado para que você possa ter o conhecimento bási
 **Curso de OneDrive**
 
 [Curso OneDrive I](https://www.youtube.com/watch?v=VgZWGOt8C-E) <br> 
-[Curso OneDrive II](https://www.youtube.com/watch?v=gnFOzeAyiPo) <br> 
+[Curso OneDrive II](https://www.youtube.com/watch?v=gnFOzeAyiPo) <br>
+
+[CLIQUE AQUI PARA VOLTA PARA TELA INICIAL](https://github.com/Wanderson304/WeS-Tecnologia-Suporte-a-Clientes-/wiki/01-%E2%80%90-Orienta%C3%A7%C3%B5es-ao-cliente)  
 
