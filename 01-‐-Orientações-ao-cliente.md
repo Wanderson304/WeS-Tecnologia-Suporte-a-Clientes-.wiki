@@ -1,4 +1,4 @@
-Abaixo segue as orientações sobre computadores comprados na W&S Tecnologia
+Abaixo segue as orientações sobre computadores comprados na W&S Tecnologia.
 
 **ORIENTAÇÕES DE USO DE COMPUTADORES**
 
