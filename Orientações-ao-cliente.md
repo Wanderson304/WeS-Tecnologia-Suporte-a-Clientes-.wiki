@@ -14,6 +14,8 @@ prejudicar sua audição.
 - Evitar comer muito próximo do teclado para evitar acumulo de resido e 
 danificar o teclado.
 
+**USO DO COMPUTADOR**
+
 A W&S Tecnologia não ensina conceitos básicos de informática por exemplo: como se usa o Excel, como se usa o Sistema.
 Porém preparamos uma trilha de conhecimento, com vídeos do Youtube, que pode ajudar o cliente a usar o melhor do 
 seu computador.
@@ -22,7 +24,7 @@ CLIQUE AQUI PARA ACESSAR A LISTA DE CURSOS
 
 **SOBRE A GARANTIA DO COMPUTADOR** <BR>
 
-- O computador é usado mais em bom estado. Foi ajustado
+- O computador é usado mas em bom estado. Foi ajustado
 para server para estudantes e ambientes de trabalho.
 O computador tem a garantia de 90 dias, das peças.
 
@@ -35,7 +37,7 @@ que na atualidade, ter acesso a um computador, facilita no desenvolvimento profi
 Para tirar duvidas sobre como usar o computador, infirmações de pagamento e nota de compra 
 use os dados abaixo:
 
-E-mail: suporte@westecnologia.com
-WhatsApp: 11 99297-2541 
+E-mail: suporte@westecnologia.com <br>
+WhatsApp: 11 99297-2541 <br>
 
 Para este produto o suporte funciona de 18:00 pm ás 19:00 PM
