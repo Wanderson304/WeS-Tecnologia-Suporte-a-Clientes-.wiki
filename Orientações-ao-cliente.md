@@ -34,8 +34,7 @@ que na atualidade, ter acesso a um computador, facilita no desenvolvimento profi
 
 **SUPORTE AO CLIENTE** <BR>
 
-Para tirar duvidas sobre como usar o computador, infirmações de pagamento e nota de compra 
-use os dados abaixo:
+Para acionar a garantia ou comprar outro computador use os meios de contato abaixo
 
 E-mail: suporte@westecnologia.com <br>
 WhatsApp: 11 99297-2541 <br>
