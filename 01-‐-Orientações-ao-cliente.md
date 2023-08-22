@@ -2,6 +2,9 @@ Abaixo segue as orientações sobre computadores comprados na W&S Tecnologia.
 
 **ORIENTAÇÕES DE USO DE COMPUTADORES**
 
+- Ao ligar o computador ele passa por uma pequena manutenção automática e na tela é exibido uma mensagem 
+em uma tela preta. Aguarde a tela preta sumir e após isso pode usar seu computador.
+
 - Nunca desligar o computador no botão ou na tomada.
 Use o sistema para desligar. 
 
